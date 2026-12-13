@@ -265,3 +265,251 @@
         .deceased-name {
             font-family: 'Noto Serif KR', 'AppleMyungjo', Georgia, serif;
             font-size: 27px;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 0.08em;
+            margin-top: 26px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .deceased-meta {
+            font-family: 'Noto Serif KR', 'AppleMyungjo', Georgia, serif;
+            font-size: 14px;
+            font-weight: 400;
+            color: #cfc7b8;
+            margin-top: 8px;
+            letter-spacing: 0.04em;
+        }
+
+        .cover-divider {
+            width: 36px;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(212, 190, 148, 0.2) 0%, #d4be94 50%, rgba(212, 190, 148, 0.2) 100%);
+            margin: 20px auto 18px;
+        }
+
+        .cover-date {
+            font-family: 'Noto Serif KR', 'AppleMyungjo', Georgia, serif;
+            font-size: 15px;
+            font-weight: 500;
+            color: #d4be94;
+            letter-spacing: 0.06em;
+        }
+
+        .greeting-section {
+            padding: 42px 24px 38px;
+            text-align: center;
+            background-color: #fcfbf8;
+            border-bottom: 8px solid #f2efe9;
+        }
+
+        .greeting-heading {
+            font-family: 'Noto Serif KR', 'AppleMyungjo', Georgia, serif;
+            font-size: 17px;
+            font-weight: 700;
+            color: #1a1b1e;
+            letter-spacing: 0.06em;
+            margin-bottom: 22px;
+        }
+
+        .greeting-text {
+            font-family: 'Noto Serif KR', 'AppleMyungjo', Georgia, serif;
+            font-size: 14.5px;
+            font-weight: 400;
+            line-height: 1.95;
+            color: #363636;
+            word-break: keep-all;
+        }
+
+        .greeting-text + .greeting-text {
+            margin-top: 18px;
+        }
+
+        .content-section {
+            padding: 36px 24px;
+            background-color: #fcfbf8;
+            border-bottom: 8px solid #f2efe9;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 22px;
+        }
+
+        .section-header::before,
+        .section-header::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background-color: #e4ded3;
+        }
+
+        .section-title {
+            font-family: 'Noto Serif KR', 'AppleMyungjo', Georgia, serif;
+            font-size: 17px;
+            font-weight: 700;
+            color: #1a1b1e;
+            letter-spacing: 0.06em;
+            white-space: nowrap;
+        }
+
+        .schedule-card {
+            background-color: #ffffff;
+            border: 1px solid #e6e0d5;
+            border-radius: 10px;
+            padding: 10px 18px;
+        }
+
+        .schedule-row {
+            display: grid;
+            grid-template-columns: 74px 1fr;
+            gap: 10px;
+            padding: 13px 0;
+            border-bottom: 1px solid #f0ece4;
+            align-items: start;
+            font-size: 14.5px;
+        }
+
+        .schedule-row:last-child {
+            border-bottom: none;
+        }
+
+        .schedule-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: 'Noto Serif KR', Georgia, serif;
+            font-weight: 600;
+            color: #9a7f4e;
+            line-height: 1.6;
+        }
+
+        .schedule-icon {
+            width: 15px;
+            height: 15px;
+        }
+
+        .schedule-value {
+            color: #222222;
+            line-height: 1.6;
+        }
+
+        .sub-note {
+            font-size: 13.5px;
+            color: #555555;
+        }
+
+        .family-list {
+            background-color: #ffffff;
+            border: 1px solid #e6e0d5;
+            border-radius: 10px;
+            padding: 8px 18px;
+        }
+
+        .family-row {
+            display: grid;
+            grid-template-columns: 68px 1fr;
+            gap: 12px;
+            padding: 12px 0;
+            border-bottom: 1px solid #f0ece4;
+            align-items: start;
+            font-size: 14.5px;
+        }
+
+        .family-row:last-child {
+            border-bottom: none;
+        }
+
+        .family-label {
+            font-weight: 600;
+            color: #6b6356;
+            line-height: 1.7;
+        }
+
+        .family-value {
+            color: #222222;
+            line-height: 1.7;
+            word-break: keep-all;
+        }
+
+        .family-chief {
+            font-weight: 700;
+            color: #141416;
+        }
+
+        .family-value > div + div {
+            margin-top: 4px;
+        }
+
+        .account-intro {
+            text-align: center;
+            font-size: 13.5px;
+            color: #666666;
+            line-height: 1.65;
+            margin-top: -6px;
+            margin-bottom: 20px;
+        }
+
+        .account-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .account-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            background-color: #ffffff;
+            border: 1px solid #e6e0d5;
+            border-radius: 8px;
+            padding: 14px 16px;
+        }
+
+        .account-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .account-holder {
+            font-size: 14.5px;
+            font-weight: 600;
+            color: #1a1b1e;
+            margin-bottom: 3px;
+        }
+
+        .account-number {
+            font-size: 14px;
+            color: #555555;
+            word-break: break-all;
+        }
+
+        .copy-btn {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            height: 34px;
+            padding: 0 12px;
+            background-color: #fcfbf8;
+            border: 1px solid #cbc3b4;
+            border-radius: 6px;
+            color: #2c2c2e;
+            font-family: inherit;
+            font-size: 12.5px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .copy-btn:active {
+            background-color: #efeae0;
+        }
+
+        .copy-btn.is-copied {
+            background-color: #1414
