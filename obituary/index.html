@@ -2,26 +2,21 @@
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
-    <!-- 어르신 조문객도 손가락으로 화면을 확대해 보실 수 있도록 확대 제한을 두지 않습니다 -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>故 임형섭 요셉 님 부고</title>
 
     <!-- 카카오톡 및 문자 링크 공유 미리보기 (Open Graph) -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://1004joseph.netlify.app">
+    <meta property="og:url" content="https://1004joseph.vercel.app">
     <meta property="og:title" content="故 임형섭 요셉 님 부고">
     <meta property="og:description" content="2026년 12월 12일(토) 선종 | 빈소: 중앙보훈병원 장례식장 2층 8호실 | 발인: 12월 15일(화) 오전 8시 (서울추모공원) | 장지: 국립이천호국원">
-    <meta property="og:image" content="https://1004joseph.netlify.app/og_preview.png">
+    <meta property="og:image" content="https://1004joseph.vercel.app/og_preview.png">
 
-    <!-- Google Fonts: 명조(Noto Serif KR) 및 고딕(Noto Sans KR) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
-        /* ==========================================================================
-           1. 전역 리셋 및 기본 타이포그래피 (100% 순수 자체 CSS)
-           ========================================================================== */
         *, *::before, *::after {
             box-sizing: border-box;
             margin: 0;
@@ -49,9 +44,6 @@
             flex-shrink: 0;
         }
 
-        /* ==========================================================================
-           2. 모바일 중앙 컨테이너 (최대 480px)
-           ========================================================================== */
         .obituary-container {
             width: 100%;
             max-width: 480px;
@@ -59,13 +51,10 @@
             margin: 0 auto;
             background-color: #fcfbf8;
             box-shadow: 0 12px 48px rgba(0, 0, 0, 0.45);
-            padding-bottom: 0;
+            padding-bottom: 84px;
             position: relative;
         }
 
-        /* ==========================================================================
-           3. 상단 고급 다크 예장 커버 (옵시디언 · 딥 차콜 + 샴페인 골드 후광 + 한지 질감)
-           ========================================================================== */
         .cover-section {
             position: relative;
             padding: 22px 20px 26px;
@@ -80,7 +69,6 @@
             border-bottom: 1px solid rgba(212, 190, 148, 0.55);
         }
 
-        /* 미세한 실크/한지 질감 노이즈 텍스처 오버레이 (SVG Data-URI) */
         .cover-section::before {
             content: '';
             position: absolute;
@@ -92,7 +80,6 @@
             z-index: 1;
         }
 
-        /* 표지 하단에서 본문(아이보리)으로 이어지는 은은한 골드 이중 마감선 */
         .cover-section::after {
             content: '';
             position: absolute;
@@ -104,7 +91,6 @@
             z-index: 3;
         }
 
-        /* 이중 앤틱 골드 헤어라인 테두리 (Outer Frame) */
         .cover-frame-outer {
             position: relative;
             z-index: 2;
@@ -113,7 +99,6 @@
             box-shadow: inset 0 0 28px rgba(0, 0, 0, 0.45);
         }
 
-        /* 이중 앤틱 골드 헤어라인 테두리 (Inner Frame) */
         .cover-frame-inner {
             position: relative;
             border: 1px solid rgba(197, 168, 118, 0.22);
@@ -123,7 +108,6 @@
             align-items: center;
         }
 
-        /* 네 모서리 절제된 클래식 코너 장식선 (Corner Accents) */
         .corner-accent {
             position: absolute;
             width: 16px;
@@ -155,14 +139,12 @@
         .corner-br::before { bottom: 0; right: 0; width: 16px; height: 1.5px; }
         .corner-br::after  { bottom: 0; right: 0; width: 1.5px; height: 16px; }
 
-        /* 최상단 천주교 십자가 SVG */
         .cover-cross {
             width: 24px;
             height: 36px;
             filter: drop-shadow(0 2px 6px rgba(212, 190, 148, 0.25));
         }
 
-        /* 십자가 아래 얇은 골드 디바이더 라인 */
         .cover-top-divider {
             width: 44px;
             height: 1px;
@@ -180,7 +162,6 @@
             margin-top: 12px;
         }
 
-        /* 영정사진 액자 (3:4 비율, 이중 매트 골드 베젤 프레임 & 깊은 그림자) */
         .portrait-frame {
             width: 174px;
             height: 232px;
@@ -315,9 +296,6 @@
             letter-spacing: 0.06em;
         }
 
-        /* ==========================================================================
-           4. 인사말 섹션
-           ========================================================================== */
         .greeting-section {
             padding: 42px 24px 38px;
             text-align: center;
@@ -347,9 +325,6 @@
             margin-top: 18px;
         }
 
-        /* ==========================================================================
-           5. 공통 본문 섹션 및 제목
-           ========================================================================== */
         .content-section {
             padding: 36px 24px;
             background-color: #fcfbf8;
@@ -381,9 +356,6 @@
             white-space: nowrap;
         }
 
-        /* ==========================================================================
-           6. 장례 일정 섹션
-           ========================================================================== */
         .schedule-card {
             background-color: #ffffff;
             border: 1px solid #e6e0d5;
@@ -430,9 +402,6 @@
             color: #555555;
         }
 
-        /* ==========================================================================
-           7. 유족 섹션
-           ========================================================================== */
         .family-list {
             background-color: #ffffff;
             border: 1px solid #e6e0d5;
@@ -475,9 +444,6 @@
             margin-top: 4px;
         }
 
-        /* ==========================================================================
-           8. 마음 전하실 곳 (상시 노출 계좌 카드)
-           ========================================================================== */
         .account-intro {
             text-align: center;
             font-size: 13.5px;
@@ -556,9 +522,6 @@
             height: 13px;
         }
 
-        /* ==========================================================================
-           9. 오시는 길 섹션
-           ========================================================================== */
         .venue-box {
             background-color: #ffffff;
             border: 1px solid #e6e0d5;
@@ -632,11 +595,8 @@
             height: 16px;
         }
 
-        /* ==========================================================================
-           10. 하단 맺음말 (천주교 위령기도)
-           ========================================================================== */
         .footer-prayer {
-            padding: 38px 24px 42px;
+            padding: 38px 24px 50px;
             text-align: center;
             background-color: #f6f3ec;
         }
@@ -649,17 +609,18 @@
             letter-spacing: 0.02em;
         }
 
-        /* ==========================================================================
-           11. 하단 액션 바 (Netlify 배지 겹침 방지용 본문 하단 배치)
-           ========================================================================== */
         .sticky-bar {
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
             width: 100%;
             max-width: 480px;
-            margin: 0 auto 80px;
             height: 56px;
             background-color: #141416;
             display: grid;
             grid-template-columns: 1fr 1fr;
+            z-index: 100;
             border-top: 1px solid rgba(212, 190, 148, 0.35);
         }
 
@@ -691,12 +652,9 @@
             height: 16px;
         }
 
-        /* ==========================================================================
-           12. 토스트 알림
-           ========================================================================== */
         .toast {
             position: fixed;
-            bottom: 76px;
+            bottom: 72px;
             left: 50%;
             transform: translateX(-50%) translateY(10px);
             background-color: rgba(20, 20, 22, 0.95);
@@ -721,17 +679,14 @@
 </head>
 <body>
     <main class="obituary-container">
-        <!-- 1. 상단 고급 다크 예장 커버 -->
         <header class="cover-section">
             <div class="cover-frame-outer">
-                <!-- 네 모서리 클래식 코너 장식 -->
                 <span class="corner-accent corner-tl" aria-hidden="true"></span>
                 <span class="corner-accent corner-tr" aria-hidden="true"></span>
                 <span class="corner-accent corner-bl" aria-hidden="true"></span>
                 <span class="corner-accent corner-br" aria-hidden="true"></span>
 
                 <div class="cover-frame-inner">
-                    <!-- 샴페인 골드 그라데이션 천주교 십자가 SVG -->
                     <svg class="cover-cross" width="24" height="36" viewBox="0 0 24 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                         <defs>
                             <linearGradient id="champagneGold" x1="12" y1="2" x2="12" y2="34" gradientUnits="userSpaceOnUse">
@@ -747,7 +702,6 @@
                     <div class="cover-top-divider" aria-hidden="true"></div>
                     <div class="cover-hanja">訃 告</div>
 
-                    <!-- 스마트 영정사진 액자 (3:4 비율, 이중 매트 골드 베젤 프레임) -->
                     <div id="portraitFrame" class="portrait-frame">
                         <div class="portrait-bezel">
                             <div class="portrait-inner">
@@ -776,7 +730,6 @@
             </div>
         </header>
 
-        <!-- 2. 인사말 -->
         <section class="greeting-section" aria-label="인사말">
             <h2 class="greeting-heading">삼가 알려드립니다.</h2>
             <p class="greeting-text">
@@ -793,7 +746,6 @@
             </p>
         </section>
 
-        <!-- 3. 장례 일정 -->
         <section class="content-section" aria-labelledby="schedule-title">
             <div class="section-header">
                 <h2 id="schedule-title" class="section-title">장례 일정</h2>
@@ -849,7 +801,6 @@
             </div>
         </section>
 
-        <!-- 4. 유족 -->
         <section class="content-section" aria-labelledby="family-title">
             <div class="section-header">
                 <h2 id="family-title" class="section-title">유족</h2>
@@ -882,7 +833,6 @@
             </div>
         </section>
 
-        <!-- 5. 마음 전하실 곳 -->
         <section class="content-section" aria-labelledby="account-title">
             <div class="section-header">
                 <h2 id="account-title" class="section-title">마음 전하실 곳</h2>
@@ -920,7 +870,6 @@
             </div>
         </section>
 
-        <!-- 6. 오시는 길 -->
         <section id="location" class="content-section" aria-labelledby="location-title">
             <div class="section-header">
                 <h2 id="location-title" class="section-title">오시는 길</h2>
@@ -956,7 +905,6 @@
             </div>
         </section>
 
-        <!-- 7. 하단 맺음말 -->
         <footer class="footer-prayer">
             <p>
                 주님, 그에게 영원한 안식을 주소서.<br>
@@ -965,7 +913,6 @@
         </footer>
     </main>
 
-    <!-- 8. 하단 액션 바 (Netlify 배지 겹침 방지용 본문 하단 배치) -->
     <nav class="sticky-bar" aria-label="빠른 이동 및 공유">
         <button type="button" class="sticky-btn" id="scrollLocationBtn">
             <svg class="sticky-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -986,14 +933,12 @@
         </button>
     </nav>
 
-    <!-- 9. 토스트 알림 -->
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script>
         (function () {
             'use strict';
 
-            /* 1. 토스트 알림 */
             var toastEl = document.getElementById('toast');
             var toastTimer = null;
 
@@ -1007,40 +952,38 @@
                 }, 2500);
             }
 
-            /* 2. 안전한 클립보드 복사 (iFrame 호환 execCommand 우선 + Clipboard API 폴백) */
             function copyText(text) {
                 return new Promise(function (resolve, reject) {
-                    try {
-                        var textarea = document.createElement('textarea');
-                        textarea.value = text;
-                        textarea.setAttribute('readonly', '');
-                        textarea.style.position = 'fixed';
-                        textarea.style.top = '-9999px';
-                        textarea.style.left = '-9999px';
-                        document.body.appendChild(textarea);
-                        textarea.focus();
-                        textarea.select();
-                        var succeeded = document.execCommand('copy');
-                        document.body.removeChild(textarea);
-                        if (succeeded) {
-                            resolve();
-                            return;
-                        }
-                    } catch (e) {
-                        // execCommand 실패 시 Clipboard API 폴백
-                    }
-
                     if (navigator.clipboard && navigator.clipboard.writeText) {
-                        navigator.clipboard.writeText(text).then(resolve).catch(reject);
+                        navigator.clipboard.writeText(text).then(resolve).catch(function () {
+                            fallbackCopy(text, resolve, reject);
+                        });
                     } else {
-                        reject(new Error('Clipboard copy failed'));
+                        fallbackCopy(text, resolve, reject);
                     }
                 });
             }
 
-            /* 3. 스마트 영정사진 로딩 & 미리보기 업로드
-               - 배포 환경(./portrait.jpg 또는 ./portrait.png 존재): 사진만 표시하고 클릭 잠금
-               - 미리보기 환경(사진 파일 없음): 액자 클릭 시 파일 선택창으로 즉시 미리보기 가능 */
+            function fallbackCopy(text, resolve, reject) {
+                try {
+                    var textarea = document.createElement('textarea');
+                    textarea.value = text;
+                    textarea.setAttribute('readonly', '');
+                    textarea.style.position = 'fixed';
+                    textarea.style.top = '-9999px';
+                    textarea.style.left = '-9999px';
+                    document.body.appendChild(textarea);
+                    textarea.focus();
+                    textarea.select();
+                    var succeeded = document.execCommand('copy');
+                    document.body.removeChild(textarea);
+                    if (succeeded) resolve();
+                    else reject(new Error('Copy failed'));
+                } catch (e) {
+                    reject(e);
+                }
+            }
+
             var portraitFrame = document.getElementById('portraitFrame');
             var portraitImg = document.getElementById('portraitImg');
             var portraitPlaceholder = document.getElementById('portraitPlaceholder');
@@ -1070,11 +1013,8 @@
             }
 
             portraitImg.addEventListener('load', function () {
-                if (portraitImg.naturalWidth > 0) {
-                    showLoadedImage();
-                } else if (!isPreviewUpload) {
-                    enablePreviewUpload();
-                }
+                if (portraitImg.naturalWidth > 0) showLoadedImage();
+                else if (!isPreviewUpload) enablePreviewUpload();
             });
 
             portraitImg.addEventListener('error', function () {
@@ -1088,27 +1028,21 @@
             });
 
             if (portraitImg.complete) {
-                if (portraitImg.naturalWidth > 0) {
-                    showLoadedImage();
-                } else if (!triedPng) {
+                if (portraitImg.naturalWidth > 0) showLoadedImage();
+                else if (!triedPng) {
                     triedPng = true;
                     portraitImg.src = './portrait.png';
                 }
             }
 
             portraitFrame.addEventListener('click', function () {
-                if (!isDeployedPortrait) {
-                    portraitFileInput.click();
-                }
+                if (!isDeployedPortrait) portraitFileInput.click();
             });
 
             portraitFileInput.addEventListener('change', function (event) {
                 var file = event.target.files && event.target.files[0];
                 if (!file) return;
-
-                if (activeObjectUrl) {
-                    URL.revokeObjectURL(activeObjectUrl);
-                }
+                if (activeObjectUrl) URL.revokeObjectURL(activeObjectUrl);
                 isPreviewUpload = true;
                 activeObjectUrl = URL.createObjectURL(file);
                 portraitImg.src = activeObjectUrl;
@@ -1116,7 +1050,6 @@
                 portraitFileInput.value = '';
             });
 
-            /* 4. 계좌번호 및 주소 복사 버튼 */
             var checkIconSvg =
                 '<svg class="copy-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
                 '<path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>' +
@@ -1149,17 +1082,13 @@
                 });
             });
 
-            /* 5. 하단 액션 바: 오시는 길 스크롤 */
             var scrollBtn = document.getElementById('scrollLocationBtn');
             var locationEl = document.getElementById('location');
-
             scrollBtn.addEventListener('click', function () {
-                if (locationEl) {
-                    locationEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
+                if (locationEl) locationEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
             });
 
-            /* 6. 하단 액션 바: 부고 전달하기 (공유 창 없이 즉시 문구 + 링크 전체 복사) */
+            /* 부고 전달하기: 공유 창 없이 즉시 문구 + 공식 Vercel 링크 전체 복사 */
             var shareBtn = document.getElementById('shareObituaryBtn');
             shareBtn.addEventListener('click', function () {
                 var fullText =
@@ -1170,7 +1099,7 @@
                     '■ 발인: 2026년 12월 15일 (화) 오전 8시 (서울추모공원)\n' +
                     '■ 장지: 국립이천호국원\n' +
                     '■ 상주: 임명수\n\n' +
-                    '■ 부고장: https://1004joseph.netlify.app';
+                    '■ 부고장: https://1004joseph.vercel.app';
 
                 copyText(fullText)
                     .then(function () {
